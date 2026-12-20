@@ -4,11 +4,11 @@ De belangrijkste plaatsen in Ever Aces.
 
 ## Hugo's Werkplaats
 
-Deze werkplaats bevindt zich in het kasteel van Bon' May. Het is een gezellige ruimte met veel uitvindingen aan de muren en op een lessenaar ligt het boek "The Tales of Ever Aces". Het is hier dat Hugo het verhaal "Fantoccio's Fate" noteert wanneer Fantoccio het hem vertelt. 
+Deze werkplaats bevindt zich in het kasteel van Bon' May. Het is een gezellige ruimte met veel uitvindingen aan de muren en op een lessenaar ligt het boek "The Tales of Ever Aces". Het is hier dat Hugo het verhaal "Fantoccio's Fate" noteert wanneer Fantoccio het hem vertelt.
 
 ## No-Where
 
-No-where is een klein dorpje in Mysteria. Clarke is hier geboren en getogen, maar nadat zijn vrouw sterft zweert hij wraak te nemen op de bevolking. Fantoccio komt hier later aan en maakt samen met Josephine de "Restoration Office". 
+No-where is een klein dorpje in Mysteria. Clarke is hier geboren en getogen, maar nadat zijn vrouw sterft zweert hij wraak te nemen op de bevolking. Fantoccio komt hier later aan en maakt samen met Josephine de "Restoration Office".
 
 ## Old East
 
