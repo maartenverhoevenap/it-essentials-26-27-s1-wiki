@@ -1,0 +1,5 @@
+# Fantoccio
+
+Fantoccio is het personage met de grootste verandering in het hele boek. Hij start als een simpele barman die een gelukkig leven in Bon' May heeft totdat zijn taverne wordt platgebrand en hij trouw zweert aan Clarke. Fantoccio wordt hergeboren en gaat op verscheidene missies voor Clarke, die hem beloofd heeft zijn vrouw terug te brengen. Fantoccio bouwt een toren buiten Bon' May waar hij zijn slachtoffers, die hij in poppen veranderd heeft, gevangen houdt.
+
+Fantoccio's leven komt tot een einde in het dorpje No-Where wanneer hij zijn oude meester, Clarke, probeert te verslaan. Fantoccio's leven was niet gemakkelijk of eerlijk, maar hij bleef doorgaan en zorgde voor een volgende generatie. Hoop had hij dus niet tekort. Achteraf gezien zou hij dingen beter gedaan kunnen hebben, minder slachtoffers en meer het goede verkiezen. Maar als je er zo over nadenkt is dit misschien wel het 'goede' einde voor Fantoccio. Misschien is het gelukkig dat Clarke voor hem koos in plaats van een persoon zonder geweten zoals Morgana.
