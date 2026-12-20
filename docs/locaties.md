@@ -1,8 +1,6 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
-
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+De belangrijkste plaatsen in Ever Aces.
 
 ## Hugo's Werkplaats
 
